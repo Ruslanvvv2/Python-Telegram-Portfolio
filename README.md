@@ -53,10 +53,12 @@
 
 ![Концепт Telegram-бота для автоматического приёма заказов](previews/order-bot-mockup.png)
 
-## 📂 Другие проекты
+## 📂 Другие проекты и ресурсы
 
+- [Awesome Telegram Bots & Tools](https://github.com/Ruslanvvv2/awesome-telegram-bots) — каталог Telegram-ботов, Python-библиотек, инструментов и ресурсов для разработчиков.
 - [FunPayCardinal-Plugins](https://github.com/Ruslanvvv2/FunPayCardinal-Plugins) — независимый каталог плагинов и дополнений.
 - [FunPayCardinal-Guide](https://github.com/Ruslanvvv2/FunPayCardinal-Guide) — руководство по установке, настройке и использованию FunPay Cardinal.
+- [GitHub Profile](https://github.com/Ruslanvvv2) — остальные проекты и обновления.
 
 ## 💼 Как проходит работа
 
@@ -68,7 +70,7 @@
 
 ## 📩 Заказать разработку
 
-Telegram: https://t.me/pluginscardinals
+Telegram: [@pluginscardinals](https://t.me/pluginscardinals)
 
 Можно написать по поводу разработки Telegram-бота, Python-скрипта, автоматизации или доработки FunPay Cardinal. Перед началом обсудим задачу, возможности реализации и условия.
 
