@@ -127,6 +127,7 @@ async def successful_payment(
         try:
             await context.bot.send_message(
                 chat_id=int(admin_chat_id),
+                message_thread_id=(int(os.getenv("ADMIN_TOPIC_ID")) if os.getenv("ADMIN_TOPIC_ID") else None),
                 text=(
                     f"Новая оплата Stars! Заказ {order_id}\n"
                     f"Товар: {product['name']}\n"
