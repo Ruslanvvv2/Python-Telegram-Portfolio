@@ -26,6 +26,26 @@
 - Уведомления и мониторинг
 - Доработка существующих решений
 
+## 📂 Примеры работ
+
+### 🤖 Telegram FAQ-бот
+Демонстрационный бот поддержки с командами, ответами на частые вопросы и безопасной настройкой токена.
+
+- [Открыть исходный код](https://github.com/Ruslanvvv2/Python-Telegram-Portfolio/blob/main/examples/telegram-faq-bot/bot.py)
+- [Инструкция по запуску](https://github.com/Ruslanvvv2/Python-Telegram-Portfolio/tree/main/examples/telegram-faq-bot)
+
+### 📊 Автоматизация Excel
+Python-скрипт для очистки текстовых ячеек и удаления пустых строк в XLSX-файлах.
+
+- [Открыть исходный код](https://github.com/Ruslanvvv2/Python-Telegram-Portfolio/blob/main/examples/excel-cleaner/clean_excel.py)
+- [Инструкция по запуску](https://github.com/Ruslanvvv2/Python-Telegram-Portfolio/tree/main/examples/excel-cleaner)
+
+### 🛍️ Telegram-магазин
+Демонстрационный магазин с каталогом товаров, корзиной, подсчётом стоимости и оформлением заказа.
+
+- [Открыть исходный код](https://github.com/Ruslanvvv2/Python-Telegram-Portfolio/blob/main/examples/telegram-shop-bot/bot.py)
+- [Инструкция по запуску](https://github.com/Ruslanvvv2/Python-Telegram-Portfolio/tree/main/examples/telegram-shop-bot)
+
 ## 📂 Мои проекты
 
 - [FunPayCardinal-Plugins](https://github.com/Ruslanvvv2/FunPayCardinal-Plugins) — независимый каталог плагинов и дополнений.
