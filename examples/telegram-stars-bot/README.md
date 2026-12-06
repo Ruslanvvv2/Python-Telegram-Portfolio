@@ -8,7 +8,7 @@
 - Выставление счёта через Telegram Bot API.
 - Проверка заказа в обработчике предварительной оплаты.
 - Подтверждение успешного платежа.
-- Уведомление администратора (необязательно).
+- Уведомление администратора (необязательно), в том числе в выбранную тему Telegram-группы (Topics).
 
 ## Требования
 
@@ -27,14 +27,14 @@ pip install -r requirements.txt
 Linux/macOS:
 ```bash
 export TELEGRAM_BOT_TOKEN="ваш_токен"
-export ADMIN_CHAT_ID="ваш_chat_id"  # необязательно
+export ADMIN_CHAT_ID="ваш_chat_id"  # необязательно\nexport ADMIN_TOPIC_ID="id_темы"  # необязательно, для группы с темами
 python bot.py
 ```
 
 Windows PowerShell:
 ```powershell
 $env:TELEGRAM_BOT_TOKEN="ваш_токен"
-$env:ADMIN_CHAT_ID="ваш_chat_id"  # необязательно
+$env:ADMIN_CHAT_ID="ваш_chat_id"  # необязательно\n$env:ADMIN_TOPIC_ID="id_темы"  # необязательно, для группы с темами
 python bot.py
 ```
 
