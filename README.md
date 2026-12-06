@@ -40,6 +40,11 @@ Python-скрипт для очистки текстовых ячеек и уд�
 - [Открыть исходный код](https://github.com/Ruslanvvv2/Python-Telegram-Portfolio/blob/main/examples/excel-cleaner/clean_excel.py)
 - [Инструкция по запуску](https://github.com/Ruslanvvv2/Python-Telegram-Portfolio/tree/main/examples/excel-cleaner)
 
+### ⭐ Telegram-бот с оплатой через Telegram Stars
+Демонстрация проекта для продажи цифровых товаров: каталог, выставление счёта в Stars, проверка и обработка платежа, уведомления администратору и поддержка Telegram Topics. Исходный код коммерческой реализации не публикуется.
+
+- [Описание проекта и возможности](https://github.com/Ruslanvvv2/Python-Telegram-Portfolio/tree/main/examples/telegram-stars-bot)
+
 ### 🛍️ Telegram-магазин
 Демонстрационный магазин с каталогом товаров, корзиной, подсчётом стоимости и оформлением заказа.
 
