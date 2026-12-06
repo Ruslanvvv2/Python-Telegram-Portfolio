@@ -46,6 +46,12 @@ Python-скрипт для очистки текстовых ячеек и уд�
 - [Открыть исходный код](https://github.com/Ruslanvvv2/Python-Telegram-Portfolio/blob/main/examples/telegram-shop-bot/bot.py)
 - [Инструкция по запуску](https://github.com/Ruslanvvv2/Python-Telegram-Portfolio/tree/main/examples/telegram-shop-bot)
 
+**Концепт интерфейса Telegram-магазина**
+
+Ниже представлен демонстрационный макет возможного интерфейса. Это визуальная концепция, а не скриншот запущенного бота.
+
+![Концепт интерфейса Telegram-магазина с водяным знаком @pluginscardinals](previews/telegram-shop-mockup.png)
+
 ## 📂 Мои проекты
 
 - [FunPayCardinal-Plugins](https://github.com/Ruslanvvv2/FunPayCardinal-Plugins) — независимый каталог плагинов и дополнений.
